@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0198-house-robber](https://github.com/pradeepguptha/DSA/tree/master/0198-house-robber) |
 | [0219-contains-duplicate-ii](https://github.com/pradeepguptha/DSA/tree/master/0219-contains-duplicate-ii) |
+| [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/pradeepguptha/DSA/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/pradeepguptha/DSA/tree/master/0605-can-place-flowers) |
@@ -96,6 +97,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
+| [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 ## String
 |  |
 | ------- |
