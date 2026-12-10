@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/pradeepguptha/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/pradeepguptha/DSA/tree/master/0053-maximum-subarray) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepguptha/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/pradeepguptha/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/pradeepguptha/DSA/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/pradeepguptha/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -120,6 +121,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepguptha/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/pradeepguptha/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 ## String
@@ -192,6 +194,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepguptha/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/pradeepguptha/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/pradeepguptha/DSA/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
