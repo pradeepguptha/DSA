@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/pradeepguptha/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/pradeepguptha/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/pradeepguptha/DSA/tree/master/0053-maximum-subarray) |
@@ -110,6 +111,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/pradeepguptha/DSA/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/pradeepguptha/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -175,6 +177,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/pradeepguptha/DSA/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/pradeepguptha/DSA/tree/master/0605-can-place-flowers) |
 ## Divide and Conquer
 |  |
