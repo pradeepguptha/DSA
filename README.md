@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/pradeepguptha/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pradeepguptha/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/pradeepguptha/DSA/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/pradeepguptha/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/pradeepguptha/DSA/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pradeepguptha/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pradeepguptha/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -219,10 +220,12 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/pradeepguptha/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/pradeepguptha/DSA/tree/master/0075-sort-colors) |
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/pradeepguptha/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/pradeepguptha/DSA/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
