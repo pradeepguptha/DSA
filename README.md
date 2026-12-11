@@ -36,6 +36,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/pradeepguptha/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/pradeepguptha/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
 | [3364-minimum-positive-sum-subarray](https://github.com/pradeepguptha/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/pradeepguptha/DSA/tree/master/3693-climbing-stairs-ii) |
 ## Stack
@@ -153,6 +154,7 @@
 | [0709-to-lower-case](https://github.com/pradeepguptha/DSA/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/pradeepguptha/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/pradeepguptha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
 ## String Matching
 |  |
 | ------- |
