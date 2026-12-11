@@ -166,6 +166,7 @@
 | [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/pradeepguptha/DSA/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3110-score-of-a-string](https://github.com/pradeepguptha/DSA/tree/master/3110-score-of-a-string) |
+| [3210-find-the-encrypted-string](https://github.com/pradeepguptha/DSA/tree/master/3210-find-the-encrypted-string) |
 ## String Matching
 |  |
 | ------- |
