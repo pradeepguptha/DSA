@@ -34,6 +34,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/pradeepguptha/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/pradeepguptha/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/pradeepguptha/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1816-truncate-sentence](https://github.com/pradeepguptha/DSA/tree/master/1816-truncate-sentence) |
 | [2073-time-needed-to-buy-tickets](https://github.com/pradeepguptha/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
@@ -156,6 +157,7 @@
 | [0709-to-lower-case](https://github.com/pradeepguptha/DSA/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/pradeepguptha/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/pradeepguptha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1816-truncate-sentence](https://github.com/pradeepguptha/DSA/tree/master/1816-truncate-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
 | [3110-score-of-a-string](https://github.com/pradeepguptha/DSA/tree/master/3110-score-of-a-string) |
 ## String Matching
