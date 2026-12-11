@@ -140,6 +140,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/pradeepguptha/DSA/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pradeepguptha/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0125-valid-palindrome](https://github.com/pradeepguptha/DSA/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepguptha/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/pradeepguptha/DSA/tree/master/0189-rotate-array) |
@@ -151,6 +152,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/pradeepguptha/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/pradeepguptha/DSA/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/pradeepguptha/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/pradeepguptha/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/pradeepguptha/DSA/tree/master/0424-longest-repeating-character-replacement) |
