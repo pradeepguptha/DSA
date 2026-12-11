@@ -159,6 +159,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/pradeepguptha/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/pradeepguptha/DSA/tree/master/0709-to-lower-case) |
+| [0796-rotate-string](https://github.com/pradeepguptha/DSA/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/pradeepguptha/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/pradeepguptha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1816-truncate-sentence](https://github.com/pradeepguptha/DSA/tree/master/1816-truncate-sentence) |
@@ -169,6 +170,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/pradeepguptha/DSA/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
