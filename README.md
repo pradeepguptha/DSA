@@ -62,6 +62,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/pradeepguptha/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/pradeepguptha/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/pradeepguptha/DSA/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/pradeepguptha/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/pradeepguptha/DSA/tree/master/0496-next-greater-element-i) |
@@ -163,6 +164,7 @@
 | [0125-valid-palindrome](https://github.com/pradeepguptha/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/pradeepguptha/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/pradeepguptha/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/pradeepguptha/DSA/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/pradeepguptha/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/pradeepguptha/DSA/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/pradeepguptha/DSA/tree/master/0796-rotate-string) |
@@ -253,6 +255,7 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/pradeepguptha/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/pradeepguptha/DSA/tree/master/0075-sort-colors) |
+| [0389-find-the-difference](https://github.com/pradeepguptha/DSA/tree/master/0389-find-the-difference) |
 ## Quicksort
 |  |
 | ------- |
@@ -266,4 +269,8 @@
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/pradeepguptha/DSA/tree/master/0918-maximum-sum-circular-subarray) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/pradeepguptha/DSA/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
