@@ -149,6 +149,7 @@
 | [0189-rotate-array](https://github.com/pradeepguptha/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pradeepguptha/DSA/tree/master/0344-reverse-string) |
+| [1768-merge-strings-alternately](https://github.com/pradeepguptha/DSA/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
@@ -164,6 +165,7 @@
 | [1108-defanging-an-ip-address](https://github.com/pradeepguptha/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/pradeepguptha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1528-shuffle-string](https://github.com/pradeepguptha/DSA/tree/master/1528-shuffle-string) |
+| [1768-merge-strings-alternately](https://github.com/pradeepguptha/DSA/tree/master/1768-merge-strings-alternately) |
 | [1816-truncate-sentence](https://github.com/pradeepguptha/DSA/tree/master/1816-truncate-sentence) |
 | [2299-strong-password-checker-ii](https://github.com/pradeepguptha/DSA/tree/master/2299-strong-password-checker-ii) |
 | [2490-circular-sentence](https://github.com/pradeepguptha/DSA/tree/master/2490-circular-sentence) |
