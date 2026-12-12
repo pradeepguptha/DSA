@@ -37,6 +37,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/pradeepguptha/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/pradeepguptha/DSA/tree/master/1528-shuffle-string) |
 | [1816-truncate-sentence](https://github.com/pradeepguptha/DSA/tree/master/1816-truncate-sentence) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pradeepguptha/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2073-time-needed-to-buy-tickets](https://github.com/pradeepguptha/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
@@ -167,6 +168,7 @@
 | [1528-shuffle-string](https://github.com/pradeepguptha/DSA/tree/master/1528-shuffle-string) |
 | [1768-merge-strings-alternately](https://github.com/pradeepguptha/DSA/tree/master/1768-merge-strings-alternately) |
 | [1816-truncate-sentence](https://github.com/pradeepguptha/DSA/tree/master/1816-truncate-sentence) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pradeepguptha/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2299-strong-password-checker-ii](https://github.com/pradeepguptha/DSA/tree/master/2299-strong-password-checker-ii) |
 | [2490-circular-sentence](https://github.com/pradeepguptha/DSA/tree/master/2490-circular-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/pradeepguptha/DSA/tree/master/2678-number-of-senior-citizens) |
