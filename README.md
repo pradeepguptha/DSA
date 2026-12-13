@@ -23,6 +23,7 @@
 | [0219-contains-duplicate-ii](https://github.com/pradeepguptha/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/pradeepguptha/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/pradeepguptha/DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/pradeepguptha/DSA/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/pradeepguptha/DSA/tree/master/0605-can-place-flowers) |
@@ -256,6 +257,7 @@
 | [0056-merge-intervals](https://github.com/pradeepguptha/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/pradeepguptha/DSA/tree/master/0075-sort-colors) |
 | [0389-find-the-difference](https://github.com/pradeepguptha/DSA/tree/master/0389-find-the-difference) |
+| [0414-third-maximum-number](https://github.com/pradeepguptha/DSA/tree/master/0414-third-maximum-number) |
 ## Quicksort
 |  |
 | ------- |
