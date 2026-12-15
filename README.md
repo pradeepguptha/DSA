@@ -50,6 +50,7 @@
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
+| [0234-palindrome-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/pradeepguptha/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/pradeepguptha/DSA/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/pradeepguptha/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -162,6 +163,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/pradeepguptha/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepguptha/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/pradeepguptha/DSA/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pradeepguptha/DSA/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/pradeepguptha/DSA/tree/master/0443-string-compression) |
@@ -224,6 +226,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/pradeepguptha/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/pradeepguptha/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/pradeepguptha/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/pradeepguptha/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -233,6 +236,7 @@
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/pradeepguptha/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0234-palindrome-linked-list) |
 ## Queue
 |  |
 | ------- |
