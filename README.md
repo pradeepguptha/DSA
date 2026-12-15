@@ -161,6 +161,7 @@
 | [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pradeepguptha/DSA/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/pradeepguptha/DSA/tree/master/0443-string-compression) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/pradeepguptha/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/pradeepguptha/DSA/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -213,6 +214,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/pradeepguptha/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0206-reverse-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/pradeepguptha/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
