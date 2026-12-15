@@ -24,10 +24,10 @@ class Solution:
         left = head
         right = prev
 
-        while right:
-            if left.val != right.val:
-                return False
+        while right :
+            if left.val != right.val :
+                return False 
             left = left.next
             right = right.next
 
-        return True
+        return True 
