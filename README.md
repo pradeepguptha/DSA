@@ -53,6 +53,7 @@
 | [0234-palindrome-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/pradeepguptha/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/pradeepguptha/DSA/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/pradeepguptha/DSA/tree/master/0844-backspace-string-compare) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/pradeepguptha/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/pradeepguptha/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Monotonic Stack
@@ -172,6 +173,7 @@
 | [0283-move-zeroes](https://github.com/pradeepguptha/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pradeepguptha/DSA/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/pradeepguptha/DSA/tree/master/0443-string-compression) |
+| [0844-backspace-string-compare](https://github.com/pradeepguptha/DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/pradeepguptha/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/pradeepguptha/DSA/tree/master/1768-merge-strings-alternately) |
@@ -192,6 +194,7 @@
 | [0443-string-compression](https://github.com/pradeepguptha/DSA/tree/master/0443-string-compression) |
 | [0709-to-lower-case](https://github.com/pradeepguptha/DSA/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/pradeepguptha/DSA/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/pradeepguptha/DSA/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/pradeepguptha/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/pradeepguptha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1528-shuffle-string](https://github.com/pradeepguptha/DSA/tree/master/1528-shuffle-string) |
@@ -264,6 +267,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/pradeepguptha/DSA/tree/master/0844-backspace-string-compare) |
 | [2073-time-needed-to-buy-tickets](https://github.com/pradeepguptha/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/pradeepguptha/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Heap (Priority Queue)
