@@ -107,6 +107,7 @@
 | [0101-symmetric-tree](https://github.com/pradeepguptha/DSA/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
+| [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -115,6 +116,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/pradeepguptha/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
+| [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
 ## Binary Tree
 |  |
 | ------- |
@@ -369,4 +371,12 @@
 | ------- |
 | [0077-combinations](https://github.com/pradeepguptha/DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/pradeepguptha/DSA/tree/master/0078-subsets) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
