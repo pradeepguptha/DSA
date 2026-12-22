@@ -56,6 +56,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/pradeepguptha/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/pradeepguptha/DSA/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/pradeepguptha/DSA/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/pradeepguptha/DSA/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/pradeepguptha/DSA/tree/master/0402-remove-k-digits) |
@@ -101,6 +102,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/pradeepguptha/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
@@ -109,6 +111,7 @@
 | [0101-symmetric-tree](https://github.com/pradeepguptha/DSA/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
@@ -128,6 +131,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/pradeepguptha/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Math
 |  |
