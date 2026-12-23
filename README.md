@@ -37,6 +37,7 @@
 | [0739-daily-temperatures](https://github.com/pradeepguptha/DSA/tree/master/0739-daily-temperatures) |
 | [0918-maximum-sum-circular-subarray](https://github.com/pradeepguptha/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/pradeepguptha/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/pradeepguptha/DSA/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/pradeepguptha/DSA/tree/master/1046-last-stone-weight) |
 | [1109-corporate-flight-bookings](https://github.com/pradeepguptha/DSA/tree/master/1109-corporate-flight-bookings) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/pradeepguptha/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -121,6 +122,7 @@
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/pradeepguptha/DSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/pradeepguptha/DSA/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -132,6 +134,7 @@
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/pradeepguptha/DSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/pradeepguptha/DSA/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -394,6 +397,7 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/pradeepguptha/DSA/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/pradeepguptha/DSA/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
@@ -403,4 +407,5 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/pradeepguptha/DSA/tree/master/0130-surrounded-regions) |
 | [0463-island-perimeter](https://github.com/pradeepguptha/DSA/tree/master/0463-island-perimeter) |
+| [1020-number-of-enclaves](https://github.com/pradeepguptha/DSA/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
