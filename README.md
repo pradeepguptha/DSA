@@ -109,6 +109,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/pradeepguptha/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
@@ -120,6 +121,7 @@
 | [0130-surrounded-regions](https://github.com/pradeepguptha/DSA/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/pradeepguptha/DSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
@@ -133,6 +135,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/pradeepguptha/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0130-surrounded-regions](https://github.com/pradeepguptha/DSA/tree/master/0130-surrounded-regions) |
+| [0226-invert-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/pradeepguptha/DSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/pradeepguptha/DSA/tree/master/0547-number-of-provinces) |
@@ -148,6 +151,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/pradeepguptha/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pradeepguptha/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/pradeepguptha/DSA/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pradeepguptha/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Math
 |  |
